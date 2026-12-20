@@ -1,6 +1,6 @@
 package {
     name = "geo_geotiff"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1814 K 地理栅格读取 (行业与生态 / 地理空间)"
