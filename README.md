@@ -1,6 +1,6 @@
 # k-geo-geotiff
 
-K1814 · 地理栅格读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1814 · 地理栅格读取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 GeoTIFF 地理栅格头文件解析，校验 II/MM 字节序标识、TIFF 魔数 42、宽高维度、像素分辨率与行列越界检测。
 
@@ -11,7 +11,7 @@ GeoTIFF 地理栅格头文件解析，校验 II/MM 字节序标识、TIFF 魔数
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geo_geotiff;`：
 
 ```sh
-k add kense-labs/k-geo-geotiff --version "^0.1.0"
+k add kense-labs/k-geo-geotiff --version "^0.1.1"
 k lock
 k audit
 ```
