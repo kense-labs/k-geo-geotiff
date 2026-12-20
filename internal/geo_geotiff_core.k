@@ -1,4 +1,4 @@
-namespace core;
+namespace geo_geotiff_core;
 
 import std;
 

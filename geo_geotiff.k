@@ -1,7 +1,7 @@
 namespace geo_geotiff;
 
 import std;
-import .internal.core;
+import .internal.geo_geotiff_core;
 
 struct GeoGrid {
     ok:            bool = false,
@@ -34,13 +34,13 @@ fn read_grid(hdr: const u8[:]) -> GeoGrid {
     } else {
         return GeoGrid { ok: false, rc: 2, .. };
     }
-    let magic = core::u16_at(hdr, 2, le);
+    let magic = geo_geotiff_core::u16_at(hdr, 2, le);
     if magic != 42 {
         return GeoGrid { ok: false, rc: 3, .. };
     }
-    let w = core::u32_at(hdr, 4, le);
-    let h = core::u32_at(hdr, 8, le);
-    let b = core::u16_at(hdr, 12, le);
+    let w = geo_geotiff_core::u32_at(hdr, 4, le);
+    let h = geo_geotiff_core::u32_at(hdr, 8, le);
+    let b = geo_geotiff_core::u16_at(hdr, 12, le);
     if w <= 0 || h <= 0 || w > 65536 || h > 65536 || b <= 0 || b > 16 {
         return GeoGrid { ok: false, rc: 4, .. };
     }
