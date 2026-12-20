@@ -1,0 +1,8 @@
+{
+  "scope": "GeoTIFF 地理栅格头文件解析，校验 II/MM 字节序标识、TIFF 魔数 42、宽高维度、像素分辨率与行列越界检测。",
+  "domain": "大小端、TIFF 魔数、栅格尺寸与波段数共 24 组 GeoTIFF 读取验证。",
+  "mutant": [
+    "    if magic != 42 {",
+    "    if magic != 43 {"
+  ]
+}
