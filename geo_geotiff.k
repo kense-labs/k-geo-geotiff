@@ -13,7 +13,7 @@ struct GeoGrid {
     cell_count:    i64  = 0,
 }
 
-fn geotiff_diagnostic(rc: i64) -> const u8[:] {
+inline fn geotiff_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "truncated_tiff_header"; }
     if rc == 2 { return "invalid_tiff_byte_order"; }
@@ -21,7 +21,7 @@ fn geotiff_diagnostic(rc: i64) -> const u8[:] {
     return "invalid_grid_dimensions";
 }
 
-fn read_grid(hdr: const u8[:]) -> GeoGrid {
+inline fn read_grid(hdr: const u8[:]) -> GeoGrid {
     // 14-byte compact GeoTIFF header: [0..2]=II/MM, [2..4]=42, [4..8]=width, [8..12]=height, [12..14]=bands
     if hdr.len < 14 {
         return GeoGrid { ok: false, rc: 1, .. };
